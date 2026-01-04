@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "name": "Chicken Gravy",
+    "amt": "199",
+    "shop": "Domino's",
+    "ftype": "Pizza",
+    "pic": "https://www.app.tutorjoes.in/img/food/1.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 2,
+    "name": "Mutton biriyani",
+    "amt": "120",
+    "shop": "Burger King",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/2.jpg",
+    "latest": "No"
+  },
+  {
+    "id": 3,
+    "name": "Chicken chilli Biryani",
+    "amt": "250",
+    "shop": "Paradise Biryani",
+    "ftype": "Non-Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/3.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 4,
+    "name": "veg biriyani",
+    "amt": "180",
+    "shop": "Ananda Bhavan",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/4.jpg",
+    "latest": "No"
+  },
+  {
+    "id": 5,
+    "name": "egg biriyani",
+    "amt": "90",
+    "shop": "Cafe Coffee Day",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/5.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 6,
+    "name": "chicken biriyani",
+    "amt": "320",
+    "shop": "Dindigul Thalappakatti",
+    "ftype": "Non-Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/6.jpg",
+    "latest": "No"
+  },
+  {
+    "id": 7,
+    "name": "chicken lollibop",
+    "amt": "60",
+    "shop": "Saravana Bhavan",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/7.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 8,
+    "name": "Mutton Eeral",
+    "amt": "150",
+    "shop": "Arabian Nights",
+    "ftype": "Non-Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/8.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 9,
+    "name": "chicken 65",
+    "amt": "100",
+    "shop": "Udupi Hotel",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/9.jpg",
+    "latest": "No"
+  },
+  {
+    "id": 10,
+    "name": "mutton fry",
+    "amt": "200",
+    "shop": "Sea Breeze",
+    "ftype": "Non-Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/10.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 11,
+    "name": "Grilled Chicken",
+    "amt": "90",
+    "shop": "Mumbai Tadka",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/11.jpg",
+    "latest": "No"
+  },
+  {
+    "id": 12,
+    "name": "Pizza",
+    "amt": "280",
+    "shop": "Bawarchi",
+    "ftype": "Non-Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/12.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 13,
+    "name": "ice biriyani",
+    "amt": "110",
+    "shop": "Chinese Wok",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/13.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 14,
+    "name": "veg soup",
+    "amt": "300",
+    "shop": "Punjabi Dhaba",
+    "ftype": "Non-Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/14.jpg",
+    "latest": "No"
+  },
+  {
+    "id": 15,
+    "name": "brawn gravy",
+    "amt": "95",
+    "shop": "Domino's",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/15.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 16,
+    "name": "chicken lollibop",
+    "amt": "140",
+    "shop": "Mainland China",
+    "ftype": "Non-Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/16.jpg",
+    "latest": "No"
+  },
+  {
+    "id": 17,
+    "name": "veg gravy",
+    "amt": "160",
+    "shop": "Italiano",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/17.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 18,
+    "name": "fried rice",
+    "amt": "40",
+    "shop": "Punjabi Rasoi",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/18.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 19,
+    "name": "Chicken rice",
+    "amt": "120",
+    "shop": "Wow Momos",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/19.jpg",
+    "latest": "No"
+  },
+  {
+    "id": 20,
+    "name": "chicken gravy",
+    "amt": "270",
+    "shop": "Barbeque Nation",
+    "ftype": "Non-Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/20.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 21,
+    "name": "Falooda",
+    "amt": "130",
+    "shop": "Cream Centre",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/21.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 22,
+    "name": "beef fry",
+    "amt": "80",
+    "shop": "Sri Krishna Sweets",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/22.jpg",
+    "latest": "No"
+  },
+  {
+    "id": 23,
+    "name": "Grilled Chicken",
+    "amt": "70",
+    "shop": "Adyar Ananda Bhavan",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/23.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 24,
+    "name": "Chicken magroni",
+    "amt": "150",
+    "shop": "Ibaco",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/24.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 25,
+    "name": "Chapathi",
+    "amt": "90",
+    "shop": "Haldiram's",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/25.jpg",
+    "latest": "No"
+  },
+  {
+    "id": 26,
+    "name": "Noodles",
+    "amt": "160",
+    "shop": "Andhra Meals",
+    "ftype": "Non-Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/26.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 27,
+    "name": "Carrot Soup",
+    "amt": "140",
+    "shop": "Chinese Wok",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/27.jpg",
+    "latest": "No"
+  },
+  {
+    "id": 28,
+    "name": "Orange Juice",
+    "amt": "190",
+    "shop": "Punjabi Rasoi",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/28.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 29,
+    "name": "Lemon juice",
+    "amt": "30",
+    "shop": "Street Corner",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/29.jpg",
+    "latest": "Yes"
+  },
+  {
+    "id": 30,
+    "name": "Orange Juice",
+    "amt": "350",
+    "shop": "Coastal Kitchen",
+    "ftype": "Non-Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/30.jpg",
+    "latest": "No"
+  }
+]

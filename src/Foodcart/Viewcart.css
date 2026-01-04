@@ -1,0 +1,157 @@
+/* Cart Page Heading */
+.cart-heading {
+  text-align: center;
+  font-size: 2rem;
+  margin: 20px 0;
+  color: #2c3e50;
+  font-weight: bold;
+
+}
+
+/* Container */
+.cart-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+ 
+}
+
+
+/* Each Product Card */
+.cart-product {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 250px;
+  /* background: #fff; */
+  background: linear-gradient(90deg, #1ec58b, #ff2222);
+
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cart-product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 45px rgba(0,0,0,0.2);
+}
+
+/* Image */
+.cart-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+/* Product Details */
+.cart-product-details {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.cart-product-details h3 {
+  margin: 5px 0;
+  font-size: 1.1rem;
+  color: #1c0da5;
+  text-shadow: 3px 3px  orange;
+  font-family: Segoe UI;
+}
+
+.cart-product-details p {
+  margin: 4px 0;
+  color: #050445;
+  font-size: 15px;
+  font-family: Segoe UI;
+}
+
+/* Quantity Controls */
+.qty-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.qty-btn {
+  padding: 5px 10px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.qty-btn:hover {
+  background: #2980b9;
+}
+
+/* Remove Button */
+.remove-btn {
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.remove-btn:hover {
+  background: #c0392b;
+}
+
+/* Total Amount */
+.total {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 1.5rem;
+  color: #27ae60;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cart-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cart-product {
+    width: 90%;
+  }
+
+  .cart-img {
+    width: 100%;
+    height: 200px;
+  }
+}
+.cart-amt {
+  text-align: center;
+  font-size: 2rem;
+  margin: 20px 0;
+  color: #10c378;
+  font-weight: bold;
+}
+/* Smooth Remove Animation */
+.remove-anim {
+  opacity: 0;
+  transform: scale(0.8) translateX(20px);
+  transition: opacity 0.12s ease, transform 0.12s ease;
+}
+.cart-page{
+  background-image: url("../assets/food_bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+

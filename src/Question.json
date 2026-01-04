@@ -1,0 +1,23 @@
+[
+    {
+        "id":1,
+        "question":"What is the Capital of France",
+        "Option":["Berlin","Madrid","paris","Rome"],
+        "CorrectOption":"paris"
+    
+    },
+     {
+        "id":2,
+        "question":"Which planet is known as the Red Planet?",
+        "Option":["Venus","Mars","Jupiter","Saturn"],
+        "CorrectOption":"Mars"
+    
+    },
+     {
+        "id":3,
+        "question":"Who wrote 'Romio and Juliet",
+        "Option":["Charles Dickens","Jane Austan","William Shakespeare","Leo Tolstoy"],
+        "CorrectOption":"William Shakespeare"
+    
+    }
+]

@@ -1,0 +1,139 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Contact Page Wrapper ===== */
+.contact-page {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #1e1e2f, #282846);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ===== Contact Container ===== */
+.contact-container {
+  background: #ffffff;
+  padding: 35px 30px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+  animation: fadeInUp 0.8s ease;
+}
+
+/* ===== Title ===== */
+.contact-container h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #1e1e2f;
+  font-size: 28px;
+}
+
+/* ===== Subtitle ===== */
+.contact-container p {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+/* ===== Form ===== */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ===== Input Group ===== */
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  resize: none;
+}
+
+/* Focus State */
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #ff9800;
+  box-shadow: 0 0 6px rgba(255, 152, 0, 0.4);
+}
+
+/* ===== Submit Button ===== */
+.contact-form button {
+  margin-top: 10px;
+  padding: 13px;
+  background: linear-gradient(90deg, #ff9800, #ff7700);
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: linear-gradient(90deg, #ff7700, #ff9800);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255, 152, 0, 0.4);
+}
+
+/* ===== Footer ===== */
+.footer {
+  margin-top: 30px;
+  padding: 15px 10px;
+  width: 100%;
+  text-align: center;
+  font-size: 14px;
+  color: #ccc;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* ===== Animation ===== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .contact-container {
+    padding: 25px 20px;
+  }
+
+  .contact-container h1 {
+    font-size: 24px;
+  }
+
+  .contact-form button {
+    font-size: 15px;
+  }
+}
